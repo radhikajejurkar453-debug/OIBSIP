@@ -1,0 +1,28 @@
+OASIS INFOBYTE - TASK 4: SENTIMENT ANALYSIS
+=======================================================
+
+Dataset Records: 67
+Training Records: 53
+Testing Records: 14
+
+Sentiment Distribution:
+Sentiment
+Positive    45
+Neutral     18
+Negative     4
+
+Model Performance:
+              Model  Accuracy  Precision   Recall  F1-Score
+        Naive Bayes  0.642857   0.413265 0.642857  0.503106
+Logistic Regression  0.642857   0.413265 0.642857  0.503106
+
+Best Model: Naive Bayes
+Best Weighted F1-Score: 0.5031
+
+Misclassified Examples:
+                                                                                         Original Text Actual Sentiment Predicted Sentiment
+             Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen.          Neutral            Positive
+         Trying out a new study technique for upcoming exams. Exploring different learning strategies.          Neutral            Positive
+                                                                Feeling a bit under the weather today.         Negative            Positive
+              Exploring a new hobby of photography during free time. Capturing moments through a lens.          Neutral            Positive
+Exploring a new part-time job opportunity for gaining work experience. Career development in progress.          Neutral            Positive
