@@ -1,0 +1,5 @@
+Cluster,Recency,Frequency,Monetary,Average_Purchase_Value,Average_Age,Customer_Count,Customer_Type
+0,178.86,2.8,97.84,38.02,41.37,1841,Potential Customers
+1,121.92,7.46,565.99,77.39,41.07,2339,Champions / High-Value
+2,173.83,4.54,341.52,81.16,41.37,4130,Loyal / Regular Customers
+3,538.28,2.63,169.35,66.86,41.51,1472,At-Risk / Low-Value Customers
