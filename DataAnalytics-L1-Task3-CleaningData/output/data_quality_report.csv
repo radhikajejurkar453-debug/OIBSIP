@@ -1,0 +1,16 @@
+Column,Data Type,Missing Values,Unique Values
+Rank,Int64,0,19
+Peak,Int64,11,2
+All Time Peak,Int64,14,4
+Actual gross,float64,0,20
+Adjusted gross (in 2022 dollars),float64,0,20
+Artist,object,0,9
+Tour title,object,0,20
+Year(s),object,0,16
+Shows,Int64,0,18
+Average gross,float64,0,20
+Ref.,object,0,20
+Actual gross_Outlier,bool,0,2
+Adjusted gross (in 2022 dollars)_Outlier,bool,0,2
+Shows_Outlier,boolean,0,2
+Average gross_Outlier,bool,0,2

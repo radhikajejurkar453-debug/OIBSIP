@@ -1,0 +1,6 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,20,20
+Total Columns,11,15
+Missing Values,25,25
+Duplicate Rows,0,0
+Columns Matching Expected Data Types,Not validated,11/11

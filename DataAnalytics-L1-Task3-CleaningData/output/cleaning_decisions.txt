@@ -1,0 +1,47 @@
+
+DATA CLEANING DECISIONS
+=======================
+
+1. COLUMN STANDARDISATION
+   Removed extra spaces and non-breaking spaces from column names.
+
+2. TEXT STANDARDISATION
+   Removed unnecessary spaces from text columns.
+   Standardised artist names.
+   Removed footnote markers and citation annotations from tour titles.
+
+3. NUMERIC CLEANING
+   Removed currency symbols and commas from monetary columns.
+   Removed ranking footnote annotations.
+   Converted numerical columns into appropriate numeric data types.
+
+4. YEAR STANDARDISATION
+   Standardised year ranges by converting en dashes and em dashes
+   into regular hyphens.
+   Year ranges were retained as strings because they represent
+   periods rather than individual dates.
+
+5. DUPLICATE REMOVAL
+   Exact duplicate records were identified and removed.
+
+6. MISSING VALUE HANDLING
+   Missing Peak, All Time Peak and Ref. values were retained.
+   These values represent unavailable source information.
+   No artificial ranking or reference values were invented.
+
+7. OUTLIER DETECTION
+   Used the Interquartile Range (IQR) method.
+   Potential outliers were flagged for investigation.
+   Extreme concert tour revenues were retained because they may
+   represent legitimate high-performing tours.
+
+8. DATA TYPE CORRECTION
+   Ranking and show columns were converted to nullable integers.
+   Monetary columns were converted to floating-point values.
+   Text and year-range columns were retained as strings.
+
+9. DATA VALIDATION
+   Checked numerical value ranges and recorded invalid values.
+
+10. OUTPUT
+    Saved the cleaned dataset and quality reports separately.
