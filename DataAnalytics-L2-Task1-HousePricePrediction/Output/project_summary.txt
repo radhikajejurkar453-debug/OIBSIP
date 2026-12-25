@@ -1,0 +1,17 @@
+OASIS INFOBYTE - LEVEL 2 TASK 1
+HOUSE PRICE PREDICTION
+=======================================================
+
+Dataset Records: 2000
+Training Records: 1600
+Testing Records: 400
+
+MODEL PERFORMANCE:
+            Model          MSE          RMSE           MAE  R2 Score
+Linear Regression 7.832147e+10 279859.725838 243241.977588 -0.006718
+ Ridge Regression 7.832112e+10 279859.104487 243243.243964 -0.006713
+ Lasso Regression 7.832145e+10 279859.695640 243241.970641 -0.006718
+
+Best Model: Ridge Regression
+RMSE: 279859.10
+R2 Score: -0.0067
