@@ -1,0 +1,29 @@
+WINE QUALITY PREDICTION - PROJECT SUMMARY
+=======================================================
+
+Dataset records used: 1143
+Number of chemical features: 11
+Training records: 914
+Testing records: 229
+Duplicate records: 125
+
+Models evaluated:
+1. Random Forest Classifier
+2. SGD Classifier
+3. Support Vector Classifier
+
+MODEL COMPARISON
+         Model  Accuracy  Macro Precision  Macro Recall  Macro F1 Score  Weighted F1 Score
+ Random Forest  0.685590         0.356695      0.336263        0.341095           0.666742
+           SVC  0.545852         0.321113      0.372656        0.321088           0.566509
+SGD Classifier  0.519651         0.275043      0.351951        0.276772           0.527618
+
+Leading model: Random Forest
+Accuracy: 0.6856
+Macro F1 Score: 0.3411
+
+CONCLUSION
+The models were evaluated using accuracy, macro precision, macro recall, macro F1 score, 
+weighted F1 score, classification reports, and confusion matrices. The leading model was 
+selected using macro F1 score to account for class imbalance. Its performance should be
+ validated on additional data before deployment.
