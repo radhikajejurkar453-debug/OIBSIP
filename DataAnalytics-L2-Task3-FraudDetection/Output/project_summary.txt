@@ -1,0 +1,82 @@
+
+FRAUD DETECTION - PROJECT SUMMARY
+============================================================
+
+Dataset: creditcard.csv
+
+Total Records: 284,807
+Total Features Used: 30
+
+Non-Fraud Transactions: 284,315
+Fraudulent Transactions: 492
+
+Fraud Percentage: 0.1727%
+Non-Fraud Percentage: 99.8273%
+
+Training Records: 227,845
+Testing Records: 56,962
+
+Training Records After SMOTE: 454,902
+
+MODEL COMPARISON
+------------------------------------------------------------
+              Model  Accuracy  Precision   Recall  F1 Score  ROC-AUC  Average Precision
+      Random Forest  0.999473   0.861702 0.826531  0.843750 0.976118           0.876468
+Logistic Regression  0.974211   0.058027 0.918367  0.109157 0.969863           0.724914
+
+BEST MODEL BY ROC-AUC
+------------------------------------------------------------
+Random Forest
+
+ROC-AUC: 0.9761
+Precision: 0.8617
+Recall: 0.8265
+F1 Score: 0.8438
+
+IMPORTANT:
+The test dataset retained its original class distribution.
+SMOTE was applied only to the training data.
+
+
+SCALABILITY DISCUSSION
+------------------------------------------------------------
+
+For a system processing one million transactions per hour,
+the average throughput would be approximately 278 transactions
+per second.
+
+A production fraud detection system should consider:
+
+1. Fast feature processing:
+   Use efficient data pipelines and precomputed transaction
+   features wherever possible.
+
+2. Model serving:
+   Deploy the trained model behind a scalable prediction API
+   or stream-processing service.
+
+3. Batch and real-time processing:
+   Use stream-processing platforms such as Apache Kafka and
+   distributed processing systems where appropriate.
+
+4. Monitoring:
+   Monitor precision, recall, fraud rate, latency, and data
+   drift continuously.
+
+5. Retraining:
+   Retrain models periodically using newly verified fraud
+   labels.
+
+6. Threshold tuning:
+   Choose a prediction threshold based on the cost of false
+   negatives and false positives.
+
+7. Infrastructure:
+   Use horizontal scaling, load balancing, and model-serving
+   instances to handle changing transaction volumes.
+
+The current project is an offline machine learning experiment.
+It does not itself demonstrate production throughput of one
+million transactions per hour. That would require load testing,
+streaming integration, monitoring, and deployment engineering.
+
